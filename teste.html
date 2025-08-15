@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teste</title>
+  <link rel="stylesheet" href="src/css/jogo.css" />
+</head>
+<body>
+  <div id="container">
+    <div class="hud">
+      <p id="error-text">Erros: <span class="error-counter">0</span></p>
+
+      <div class="pop-up" id="start-screen">
+        <h1>Coloque os lixos nas lixeiras certas, quer tentar?</h1>
+        <button onclick="StartGame()">Começar</button>
+      </div>
+
+      <div class="pop-up disabled" id="end-screen">
+        <h1>Você terminou o jogo!</h1>
+        <p><span class="error-counter">0</span> <span>erro(s)</span></p>
+        <button onclick="RestartGame()">Reiniciar</button>
+      </div>
+    </div>
+
+    <div class="lixeiras">
+      <div class="dropzone" data-accept="1">
+        <img src="src/assets/Lixeira Red-fechar.gif" alt="Lixeira Vermelha" class="gif-lixeira"
+          data-default="src/assets/Lixeira Red-fechar.gif"
+          data-open="src/assets/Lixeira Red-abrir.gif"
+          data-close="src/assets/Lixeira Red-fechar.gif"/>
+      </div>
+
+      <div class="dropzone" data-accept="2">
+        <img src="src/assets/Lixeira Blue-fechar.gif" alt="Lixeira Azul" class="gif-lixeira"
+          data-default="src/assets/Lixeira Blue-fechar.gif"
+          data-open="src/assets/Lixeira Blue-abrir.gif"
+          data-close="src/assets/Lixeira Blue-fechar.gif" />
+      </div>
+
+      <div class="dropzone" data-accept="3">
+        <img src="src/assets/Lixeira Yellow-fechar.gif" alt="Lixeira Amarela" class="gif-lixeira"
+          data-default="src/assets/Lixeira Yellow-fechar.gif"
+          data-open="src/assets/Lixeira Yellow-abrir.gif"
+          data-close="src/assets/Lixeira Yellow-fechar.gif" />
+      </div>
+
+      <div class="dropzone" data-accept="4">
+        <img src="src/assets/Lixeira Green-fechar.gif" alt="Lixeira Verde" class="gif-lixeira"
+          data-default="src/assets/Lixeira Green-fechar.gif"
+          data-open="src/assets/Lixeira Green-abrir.gif"
+          data-close="src/assets/Lixeira Green-fechar.gif" />
+      </div>
+
+      <div class="dropzone" data-accept="5">
+        <img src="src/assets/Lixeira Brown-fechar.gif" alt="Lixeira Marrom" class="gif-lixeira"
+          data-default="src/assets/Lixeira Brown-fechar.gif"
+          data-open="src/assets/Lixeira Brown-abrir.gif"
+          data-close="src/assets/Lixeira Brown-fechar.gif" />
+      </div>
+
+      <div class="dropzone" data-accept="6">
+        <img src="src/assets/Lixeira Gray-fechar.gif" alt="Lixeira Cinza" class="gif-lixeira"
+          data-default="src/assets/Lixeira Gray-fechar.gif"
+          data-open="src/assets/Lixeira Gray-abrir.gif"
+          data-close="src/assets/Lixeira Gray-fechar.gif" />
+      </div>
+    </div>
+
+    <div class="container" id="itens">
+      <div id="1" class="draggable" draggable="true">
+        <img src="src/assets/Garrafa.png" alt="Garrafa" class="draggable-img" draggable="false" />
+      </div>
+      <div id="2" class="draggable" draggable="true">
+        <img src="src/assets/Jornal.png" alt="Garrafa" class="draggable-img" draggable="false" />
+      </div>
+      <div id="3" class="draggable" draggable="true">
+        <img src="src/assets/Metal.png" alt="Garrafa" class="draggable-img" draggable="false" />
+      </div>
+      <div id="4" class="draggable" draggable="true">
+        <img src="src/assets/Vidro.png" alt="Garrafa" class="draggable-img" draggable="false" />
+      </div>
+      <div id="5" class="draggable" draggable="true">
+        <img src="src/assets/Banana.png" alt="Casca de Banana" class="draggable-img" draggable="false" />
+      </div>
+    </div>
+  </div>
+
+  <script src="src/js/jogo.js" defer></script>
+</body>
+</html>

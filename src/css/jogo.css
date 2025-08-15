@@ -1,0 +1,154 @@
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Pixelify Sans", sans-serif;
+}
+#container {
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+    max-height: 100vh;
+    text-align: center;
+    padding: 20px;
+    background-color: aliceblue;
+    background-size: cover;
+    background-position: center;
+}
+
+.hud {
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#error-text {
+    position: fixed;
+    font-size: 5vw;
+    color: rgb(186, 84, 84);
+    bottom: 0;
+}
+.pop-up {
+    z-index: 4;
+    background-color: rgb(215, 207, 207);
+    border: solid 0.5rem;
+    width: 80%;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;    
+}
+.pop-up h1 {
+    font-size: 3rem;
+}
+.pop-up p {
+    font-size: 2rem;
+}
+.pop-up button {
+    font-size: 3rem;
+    padding: 1rem;
+    margin-top: 4rem;
+    border: solid 0.3rem;
+}
+.pop-up button:hover {
+    background-color: rgb(221, 221, 215);
+    transform: scale(105%);
+    transition: all 0.2s ease-in-out;
+
+}
+
+.container {
+    margin-bottom: 30px;
+}
+.draggable {
+    position: absolute;
+    padding: 0;
+    font-size: 75px;
+    margin: 125px 0 0 0;
+    border: transparent;
+    cursor: grab;
+    background: none;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+.draggable-img {
+    width: 150px;
+    height: auto;
+}
+
+.lixeiras {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5  0px;
+    margin-bottom: 30px;
+}
+.dropzone {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 10vw;
+    height: 10vw;
+    margin: 0;
+    vertical-align: top;
+}
+.dropzone img {
+    width: 20vw;
+    height: 20vw;
+}
+.gif-lixeira {
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.disabled {
+    display: none;
+}
+
+@media (width < 40rem) {
+    .game-title {
+        font-size: 2rem;
+    }
+
+    .container img{
+        width: 20vw;
+    }
+
+    .dropzone {
+        width: 20vw;
+        height: 20vw;
+    }
+
+    .dropzone img {
+        width: 40vw;
+        height: 40vw;
+    }
+
+}
+
+@media (width < 30rem) {
+    .game-title {
+        font-size: 1.6rem;
+    }
+}
+
+@media (width < 20rem) {
+    .game-title {
+        font-size: 1.2rem;
+    }
+
+    .dropzone {
+        width: 25vw;
+        height: 25vw;
+    }
+
+    .dropzone img {
+        width: 60vw;
+        height: 60vw;
+    }
+}
